@@ -78,7 +78,7 @@ def main(args):
 
     treename_mapping_file = args.filename_samplename_mapping
     if not treename_mapping_file:
-        treename_mapping_file = os.path.join(corpus_dir + "filename_index.csv")
+        treename_mapping_file = os.path.join(corpus_dir, "filename_index.csv")
 
     if os.path.isfile(treename_mapping_file):
         treename_mapping_df = pd.read_csv(
